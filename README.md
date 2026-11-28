@@ -7,7 +7,7 @@
 Browse, organize, and automatically cycle high-resolution wallpapers from [Wallhaven](https://wallhaven.cc) — built with Jetpack Compose, Dynamic Color, and background WorkManager automation.
 
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0+-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
-[![GitHub Release](https://img.shields.io/github/v/release/wekomodo/walldo?style=flat-square&logo=github)](https://github.com/wekomodo/Walldo-release/releases/tag/Cuqoi)
+[![GitHub Release](https://img.shields.io/github/v/release/wekomodo/Walldo-release?style=flat-square&logo=github)](https://github.com/wekomodo/Walldo-release/releases/latest)
 [![Obtainium](https://img.shields.io/badge/Obtainium-Supported-blueviolet?style=flat-square)](https://github.com/ImranR98/Obtainium)
 
 [Download & Editions](#-editions--downloads) • [Features](#-features) • [Screenshots](#-screenshots) • [Feedback & Issues](#-feedback--support)
