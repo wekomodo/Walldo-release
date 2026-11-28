@@ -7,6 +7,7 @@
 Browse, organize, and automatically cycle high-resolution wallpapers from [Wallhaven](https://wallhaven.cc) — built with Jetpack Compose, Dynamic Color, and background WorkManager automation.
 
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0+-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Download-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.enigmaticdevs.wallhaven)
 [![GitHub Release](https://img.shields.io/github/v/release/wekomodo/Walldo-release?style=flat-square&logo=github)](https://github.com/wekomodo/Walldo-release/releases/latest)
 [![Obtainium](https://img.shields.io/badge/Obtainium-Supported-blueviolet?style=flat-square)](https://github.com/ImranR98/Obtainium)
 
@@ -31,6 +32,9 @@ Walldo is distributed in two build flavors depending on where you install it:
 
 > **Get the GitHub APK:** Head over to the [**Releases**](https://github.com/wekomodo/walldo/releases) page to download the latest APK, or track updates automatically via [**Obtainium**](https://github.com/ImranR98/Obtainium).
 
+> **Download:**
+> - **Google Play Store (SFW + Pro):** [Get it on Google Play](https://play.google.com/store/apps/details?id=com.enigmaticdevs.wallhaven)
+> - **GitHub Direct APK (Full Purity Filters):** Download the latest `.apk` from [**Releases**](https://github.com/wekomodo/Walldo-release/releases/latest) or track updates automatically via [**Obtainium**](https://github.com/ImranR98/Obtainium).
 ---
 
 ## ✨ Features
