@@ -60,7 +60,7 @@ Walldo is distributed in two build flavors depending on where you install it:
 
 | Home & Discovery | Wallpaper Details | Collections | Auto-Wallpaper |
 | :---: | :---: | :---: | :---: |
-| ![Home Screen](screenshots/home.png) | ![Wallpaper Detail](screenshots/detail.png) | ![Collections](screenshots/collections.png) | ![Auto Wallpaper](screenshots/autowallpaper.png) |
+| ![Home Screen](screenshots/home.png) | ![Wallpaper Detail](screenshots/wallpaper_detail.png) | ![Collections](screenshots/collections.png) | ![Auto Wallpaper](screenshots/auto_wallpaper.png) |
 
 ---
 
