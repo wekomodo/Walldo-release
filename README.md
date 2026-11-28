@@ -30,8 +30,6 @@ Walldo is distributed in two build flavors depending on where you install it:
 | **In-App Pro Upgrade (Google Play Billing)** | ✅ | ❌ *(Not available yet)* |
 | **Full Purity Filters (SFW / Sketchy / NSFW)** | ❌ *(Restricted by Play policy)* | ✅ *(Requires Wallhaven API key/login)* |
 
-> **Get the GitHub APK:** Head over to the [**Releases**](https://github.com/wekomodo/walldo/releases) page to download the latest APK, or track updates automatically via [**Obtainium**](https://github.com/ImranR98/Obtainium).
-
 > **Download:**
 > - **Google Play Store (SFW + Pro):** [Get it on Google Play](https://play.google.com/store/apps/details?id=com.enigmaticdevs.wallhaven)
 > - **GitHub Direct APK (Full Purity Filters):** Download the latest `.apk` from [**Releases**](https://github.com/wekomodo/Walldo-release/releases/latest) or track updates automatically via [**Obtainium**](https://github.com/ImranR98/Obtainium).
